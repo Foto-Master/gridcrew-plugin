@@ -1,0 +1,22 @@
+{
+  "name": "gridcrew",
+  "displayName": "GridCrew",
+  "version": "1.0.0",
+  "description": "Connect Claude to GridCrew workspaces to search boards, inspect typed schemas, read items and discussions, create items, update cells, and post updates.",
+  "author": {
+    "name": "Foto Master LLC",
+    "email": "support@fotomaster.com",
+    "url": "https://gridcrew.ai"
+  },
+  "homepage": "https://gridcrew.ai/api#mcp",
+  "repository": "https://github.com/Foto-Master/gridcrew-plugin",
+  "license": "MIT",
+  "keywords": [
+    "gridcrew",
+    "boards",
+    "tasks",
+    "work-management",
+    "project-management",
+    "mcp"
+  ]
+}

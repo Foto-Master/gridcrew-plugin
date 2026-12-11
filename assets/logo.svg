@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="GridCrew">
+  <rect x="24" y="24" width="464" height="464" rx="124" fill="#2E66F6" />
+  <rect x="116" y="116" width="124" height="124" rx="28" fill="#FFFFFF" />
+  <rect x="272" y="116" width="124" height="124" rx="28" fill="#FFFFFF" fill-opacity="0.55" />
+  <rect x="116" y="272" width="124" height="124" rx="28" fill="#FFFFFF" fill-opacity="0.55" />
+  <rect x="272" y="272" width="124" height="124" rx="28" fill="#FFFFFF" />
+</svg>

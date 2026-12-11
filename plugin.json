@@ -1,0 +1,43 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gridcrew",
+  "displayName": "GridCrew",
+  "version": "1.0.0",
+  "description": "Plan and track team work in GridCrew: find boards and items, inspect typed columns, update fields, and post discussions with per-workspace OAuth permissions.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my GridCrew boards and summarize what is active",
+    "Find open items on my GridCrew project board and group them by status",
+    "Create a new item in GridCrew and post a kickoff update"
+  ],
+  "keywords": [
+    "gridcrew",
+    "project-management",
+    "work-management",
+    "boards",
+    "tasks",
+    "tables",
+    "mcp"
+  ],
+  "author": {
+    "name": "Foto Master LLC",
+    "email": "support@fotomaster.com",
+    "url": "https://gridcrew.ai"
+  },
+  "homepage": "https://gridcrew.ai/api#mcp",
+  "repository": "https://github.com/Foto-Master/gridcrew-plugin",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "GridCrew",
+        "shortDescription": "Manage GridCrew boards & work",
+        "longDescription": "Connect your GridCrew workspace to inspect board schemas, search items and subitems, read discussions, create items, update typed fields, and post updates using your existing organization and board permissions.",
+        "developerName": "Foto Master LLC",
+        "category": "Productivity",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": "List my GridCrew boards and summarize the open items."
+      }
+    }
+  }
+}
