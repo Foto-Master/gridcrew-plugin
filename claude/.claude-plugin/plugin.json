@@ -1,7 +1,7 @@
 {
   "name": "gridcrew",
   "displayName": "GridCrew",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find tasks, summarize progress, and read discussions in GridCrew. With editing access, create tasks, update fields, and post replies.",
   "author": {
     "name": "Foto Master LLC",
